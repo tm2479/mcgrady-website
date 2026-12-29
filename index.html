@@ -134,13 +134,15 @@ main,.end{position:relative;z-index:1}
 .end .mail{display:block;font-size:clamp(19px,2.2vw,30px);font-weight:600;letter-spacing:-.035em;margin:24px 0;overflow-wrap:anywhere}
 .end footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-top:36px;font-size:14px}
 .end footer img{width:160px;height:auto;display:block}
+.end footer p{max-width:58ch;line-height:1.5}
+@media(max-width:600px){.end .r{position:relative;background:#fff;box-shadow:0 0 0 20px #fff}.end .r::before{content:"";position:absolute;inset:-70px -20px auto;height:50px;background:linear-gradient(0deg,#fff,rgba(255,255,255,0))}.end footer{position:relative;background:#fff}}
 </style>
 <section class="end" id="contact" data-s="swoosh">
   <div class="w"><h2>What could your team do with more time?</h2>
   <div class="r"><p class="lead">Tell us what you’d like to do with AI, or ask us where to start.</p>
   <a class="mail" href="mailto:hello@mcgradytechnologies.com">hello@mcgradytechnologies.com</a>
   <button class="btn" id="copy" type="button">Copy email address</button></div></div>
-  <footer class="w"><img src="logo.png" width="900" height="240" alt="McGrady Technologies"><span class="soft">© 2026 McGrady Technologies</span></footer>
+  <footer class="w"><img src="logo.png" width="900" height="240" alt="McGrady Technologies"><p class="soft">© 2026 McGrady Technologies Ltd. Registered in England and Wales, company number 17389444. Registered office: 35 Trem Yr Eglwys, Coed Y Glyn, Wrexham, LL13 7QE.</p></footer>
 </section>
 
 <script>
